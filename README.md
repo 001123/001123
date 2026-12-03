@@ -26,6 +26,8 @@ const duy: Developer = {
 };
 ```
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=001123&theme=0)](https://git-wrapped.com/profiles/001123)
+
 ## 🤖 How I work with AI
 
 - **Daily driver:** Claude Code since 2024, with project conventions in `CLAUDE.md` and custom commands/skills

@@ -49,6 +49,7 @@ const duy: Developer = {
 ## 📫 Connect with me
 
 - 💼 LinkedIn: [Bui Khuong Duy](https://www.linkedin.com/in/buikhuongduy)
+- 🌐 Website & Blog: [Bui Khuong Duy](https://buikhuongduy.com)
 
 Thanks for visiting my profile, have a nice day! 🙏
 
